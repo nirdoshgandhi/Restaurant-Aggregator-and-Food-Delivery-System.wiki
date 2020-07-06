@@ -1,5 +1,5 @@
 
-# Restaurant Aggregator & Food Delivery System
+## Introduction
 
 * This Repository is based on UML Diagrams, Pencil Diagrams of the system and its explanation including some points on features that are available and additionally desired.
 * The system is made for provides information, menus and user-reviews of restaurants, and also has food delivery options from partner restaurants in select cities.
